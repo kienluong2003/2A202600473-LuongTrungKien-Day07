@@ -19,12 +19,16 @@ from src.models import Document
 from src.store import EmbeddingStore
 
 SAMPLE_FILES = [
-    "data/python_intro.txt",
-    "data/vector_store_notes.md",
-    "data/rag_system_design.md",
-    "data/customer_support_playbook.txt",
-    "data/chunking_experiment_report.md",
-    "data/vi_retrieval_notes.md",
+    "data/Iran.md",
+    "data/hunterBiden.md",
+    "data/netanyahu.txt",
+    "data/FBI-bat-nguoi.md",
+    "data/ba-melania-bac-bo-co-lien-he-voi-ty-phu-au-dam-epstein.md",
+    "data/Quan-chuc-Iran-Bac-bo-uranium.md",
+    "data/khoanh-khac-mai-vom-nha-thi-dau-olympic-boc-chay.md",
+    "data/tinh-nang-uav-hon-200-trieu-usd-cua-my-mat-tich-gan-iran.md",
+    "data/ukraine.txt",
+    "data/thach-thuc-mo-lai-eo-bien-hormuz.md"
 ]
 
 
@@ -64,7 +68,7 @@ def demo_llm(prompt: str) -> str:
 
 def run_manual_demo(question: str | None = None, sample_files: list[str] | None = None) -> int:
     files = sample_files or SAMPLE_FILES
-    query = question or "Summarize the key information from the loaded files."
+    query = question or "Hunter Biden là ai?"
 
     print("=== Manual File Test ===")
     print("Accepted file types: .md, .txt")
